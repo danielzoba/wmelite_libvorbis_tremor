@@ -1828,6 +1828,7 @@ ogg_int64_t ov_time_tell(OggVorbis_File *vf){
   int link=0;
   ogg_int64_t pcm_total=0;
   ogg_int64_t time_total=0;
+  ogg_int64_t retval;
 
   if(vf->ready_state<OPENED)return(OV_EINVAL);
   if(vf->seekable){
