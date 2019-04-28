@@ -1,0 +1,4 @@
+apply plugin: "com.android.library"
+apply from: "../../../theoraplayer/android-studio/generic/default.gradle"
+apply from: "../../../theoraplayer/android-studio/generic/native.gradle"
+apply from: "../../../theoraplayer/android-studio/generic/c.gradle"
