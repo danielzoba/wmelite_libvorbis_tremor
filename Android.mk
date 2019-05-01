@@ -36,6 +36,6 @@ LOCAL_SRC_FILES += \
         $(LOCAL_PATH)/codebook.c \
         $(LOCAL_PATH)/sharedbook.c \
 
-LOCAL_CFLAGS += -Wall -Wextra -Wcast-align -Wno-unused-label -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -Wno-unused-but-set-variable -Wno-sign-compare -Wno-main -Wno-parentheses -Wno-switch -Wno-array-bounds -Wno-narrowing -Wno-maybe-uninitialized -Wno-format -Wno-write-strings -Wno-unused-value
+LOCAL_CFLAGS += -Wall -Wextra -Wno-unused-label -Wno-unused-function -Wno-unused-parameter -Wno-unused-variable -Wno-unused-const-variable -Wno-uninitialized -Wno-sign-compare -Wno-main -Wno-parentheses -Wno-switch -Wno-array-bounds -Wno-narrowing  -Wno-format -Wno-write-strings -Wno-unused-value
 
 include $(BUILD_SHARED_LIBRARY)
